@@ -41,8 +41,8 @@ A multithreaded file transfer application built with Java sockets. One server ha
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/SamruddhiKulkarni123/Concurrent-FTP-Server.git
-cd Concurrent-FTP-Server
+git clone https://github.com/SamruddhiKulkarni123/Programming.git
+cd Programming/Java_Programming/CompetitiveProgramming/Projects/Concurrent_FTP_Server
 ```
 
 ### 2. Start the server
